@@ -32,6 +32,6 @@ function  resultReport( marks ) {
     return result;
 }
 
-const input=[99, 87, 67, 12 ,87,40];
+const input=[];
 const report=resultReport(input);
 console.log(report);

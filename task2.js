@@ -17,6 +17,6 @@ function  onlyCharacter( str ) {
      
 }
 
-const input="Serv er : : Do wn";
+const input=" ha ck m e 1 @ru.c  n  ";
 const only=onlyCharacter(input);
 console.log(only);

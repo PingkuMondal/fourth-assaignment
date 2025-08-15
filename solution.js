@@ -32,9 +32,10 @@ function  bestTeam( player1, player2 ) {
     const value1=player1.foul+player1.cardY+player1.cardR;
     const value2=player2.foul+player2.cardY+player2.cardR;
 
-    if(typeof player1 !== 'object' || typeof player2 !== 'object' || player1===null || player2 ===null){
+    if(typeof player1 !== 'object' || typeof player2 !== 'object' || Array.isArray(player1)===true || Array.isArray(player2)===true|| player1===null || player2 ===null){
         return "Invalid";
     }
+   
     if(Object.keys(player1).length !==4 || Object.keys(player2).length !==4 ){
         return "Invalid";
 
@@ -113,3 +114,4 @@ function  resultReport( marks ) {
     };
     return result;
 }
+

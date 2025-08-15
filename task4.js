@@ -16,8 +16,8 @@ function  isSame(arr1 , arr2 ) {
          
 }
 
-const input1= [1,null ,3];
-const input2= '1 ,3';
+const input1= [1 , 4, 4] ;
+const input2=  [1 , 4  , 4];
 
 const same=isSame(input1,input2);
 console.log(same);
